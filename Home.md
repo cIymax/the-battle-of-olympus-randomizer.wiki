@@ -1,4 +1,4 @@
-Welcome to the the-battle-of-olympus-randomizer wiki!
+# Battle of Olympus: Item Randomizer
 
 ## Discord
 
