@@ -14,7 +14,7 @@ https://www.romhacking.net/hacks/8283/
 \* Included in base hack, Explorer Edition
 
 ## Randomizer
-1. All items randomized, including NPC items, enemy items, and background items
+1. All items randomized.  Includes NPC items, enemy items, and background items
 1. Manual and auto seeding
 1. Configure or even randomize your starting location
 1. Configure the number of starting items in a range from zero to four
