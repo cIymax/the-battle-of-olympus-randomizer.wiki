@@ -32,7 +32,7 @@ https://www.romhacking.net/hacks/8283/
 1. New weapon: fists of Argus.  May have been a dev weapon!
 1. The lighting effect of the fist Argus has been moved to a new fire projectile for the fists, which allows the poor range of fist Argus to be improved.+  Hold A while executing the Argus to activate the fire projectile.
 1. New harp warp in Argolis when you have 66 or 660 olives
-1. "Konami codes" for starting in the middle or end of game progression.  Great for attempting certain challenges.
+1. "Konami codes" for starting in the middle or end of game progression.  Great for attempting boss challenges!
 1. Fist and sandal-less overrides for Konami codes+
 1. Turbo option that increases player movement speed by 50%.+
 1. Super option that increases player running jump height by 50% of base jump height without sandals.+  Does not affect standing jump height or walking jump height.
