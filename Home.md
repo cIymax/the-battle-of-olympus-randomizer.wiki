@@ -14,10 +14,7 @@ https://www.romhacking.net/hacks/8283/
 \* Included in base hack, Explorer Edition
 
 ## New Features
-1. Olive pickup rate increased to 16x (10x with increased carrying capacity; see below)*
-1. Salamander-skin pickup rate increased to 4x*
 1. Seaway unblocked between Argolis and Phrygia.*  Creates new routing possibilities!
-1. Tartarus available from game start.*  Great for low% challenge runs!
 1. New weapon: fists of Argus.  May have been a dev weapon!
 1. The lighting effect of the fist Argus has been moved to a new fire projectile for the fists.  Hold A while executing the Argus to activate the fire projectile.
 1. New harp warp in Argolis when you have 66 or 660 olives
@@ -35,6 +32,9 @@ https://www.romhacking.net/hacks/8283/
 1. Olive-carrying capacity expanded from 99 to 990.
 
 ## Balancing Changes
+1. Olive pickup rate increased to 16x (10x with increased carrying capacity; see below)*
+1. Salamander-skin pickup rate increased to 4x*
+1. Tartarus available from game start.*  Great for low% challenge runs!
 1. Quick start starts you at Zeus's Temple by default, with three starting items including Ocarina
 1. Softlock potential has been eliminated by making certain bosses vulnerable to wooden weapons, though they will still require a greater number of hits
 1. Sword Argus no longer depletes player health
