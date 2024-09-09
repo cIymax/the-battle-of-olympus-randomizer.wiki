@@ -17,7 +17,7 @@ Use only with the US version of the game.  Other authorized hosts: RHDO.
 https://www.romhacking.net/hacks/8283/
 
 ## 3. Features
-
+https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/Features
 
 ## 4. Retro Achievements
 
