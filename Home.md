@@ -8,8 +8,6 @@ Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
 https://www.romhacking.net/hacks/8283/
 
-## Builds
-
 ## Legend
 \* Included in base hack, Explorer Edition
 
@@ -20,26 +18,28 @@ https://www.romhacking.net/hacks/8283/
 1. Configure the number of starting items in a range from zero to four
 1. Choose between ocarina and harp for three-item starts
 
-## New Features
-1. Seaway unblocked between Argolis and Phrygia.*  Creates new routing possibilities!
+## New Secrets
 1. New weapon: fists of Argus.  May have been a dev weapon!
 1. The lighting effect of the fist Argus has been moved to a new fire projectile for the fists.  Hold A while executing the Argus to activate the fire projectile.
 1. New harp warp in Argolis when you have 66 or 660 olives
 1. "Konami Codes" for starting in the middle or end of game progression.  Great for attempting certain challenges
-1. Supports Retro Achievements
+1. Turbo option that increases player movement speed by 50%
+1. Super option that increases player running jump height by 50% of base jump height without sandals.  Does not affect standing jump height or walking jump height.
+1. Player kill switch: hold Select while exiting the inventory menu.  Great for speedrun attempts!
+
+## Game Improvements
+1. Seaway unblocked between Argolis and Phrygia.*  Creates new routing possibilities!
 1. Harp routes rerouted to form a greater, singular loop.  It's between Phthia, Laconia, and Argolis.
 1. Argus beam range extended by the number of fragments of love you have collected, for a max added range of 200%
 1. Faster walking on stairs
 1. Jumping off stairs
 1. The cutscene preceding the title screen has been skipped
-1. Turbo option that increases player movement speed by 50%
-1. Super option that increases player running jump height by 50% of base jump height without sandals.  Does not affect standing jump height or walking jump height.
 1. Nerfed Tartarus City's upside-down gap jump's forced flip point
-1. Player kill switch: hold Select while exiting the inventory menu.  Great for speedrun attempts!
 1. Olive-carrying capacity expanded from 99 to 990.
 1. Tartarus troll door nerfed
+1. Supports Retro Achievements—see below
 
-## Balancing Changes
+## Game Balancing
 1. Olive pickup rate increased to 16x (10x with increased carrying capacity—see above)*
 1. Salamander-skin pickup rate increased to 4x*
 1. Tartarus available from game start.*  Great for low% challenge runs!
