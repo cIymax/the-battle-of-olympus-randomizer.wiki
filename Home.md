@@ -8,10 +8,10 @@ Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
 ## 2. Available Builds
 
-### 1.77 Development
+### v1.77 Development
 Recommended.  Private build available via Discord linked above.  Other authorized hosts: none.
 
-### 1.41 Release
+### v1.41 Release
 Use only with the US version of the game.  Other authorized hosts: RHDO.
 
 https://www.romhacking.net/hacks/8283/
