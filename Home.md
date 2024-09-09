@@ -6,9 +6,14 @@
 
 Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
-## Patch Download
-Use only with the US version of the game.
+## Available Builds
+
+### 1.41 Release
+Use only with the US version of the game.  Other authorized hosts: RHDO
 https://www.romhacking.net/hacks/8283/
+
+### 1.77 Dev Build
+Available via Discord linked above.  Other authorized hosts: none
 
 ## Legend
 \* Included in base hack, Explorer Edition
