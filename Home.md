@@ -23,8 +23,7 @@ https://www.romhacking.net/hacks/8283/
 ## Randomizer
 1. All items randomized.  Includes NPC items, enemy items, and background items
 1. Manual and auto seeding
-1. Configure or even randomize your starting location for manual seeding
-1. Configure or even randomize your starting location for auto seeding+
+1. Configure or even randomize your starting location for manual seeding (and auto seeding+)
 1. Configure the number of starting items in a range from zero to four
 1. Choose between ocarina and harp for three-item starts
 
