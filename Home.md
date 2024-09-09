@@ -1,11 +1,11 @@
 # Battle of Olympus: Item Randomizer
 
-## Discord
+## Community Discord
 
 Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
-## Download
-
+## Patch Download
+Use only with the US version of the game.
 https://www.romhacking.net/hacks/8283/
 
 ## Legend
