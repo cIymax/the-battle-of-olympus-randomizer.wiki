@@ -16,7 +16,7 @@ Use only with the US version of the game.  Other authorized hosts: RHDO.
 
 https://www.romhacking.net/hacks/8283/
 
-## 8. Retro Achievements
+## 3. Retro Achievements
 
 ### Core Set
 https://retroachievements.org/game/27741
@@ -24,6 +24,6 @@ https://retroachievements.org/game/27741
 ### Bonus Set
 https://retroachievements.org/game/28137
 
-## 10. Base Hack
+## 4. Base Hack
 ### Explorer Edition
 https://www.romhacking.net/hacks/7581/
