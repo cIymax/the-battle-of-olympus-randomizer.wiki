@@ -4,6 +4,10 @@
 
 Non-expiring invite to Discord community: https://discord.gg/n6qaSM7Bwt
 
+## Download
+
+https://www.romhacking.net/hacks/8283/
+
 ## Builds
 
 ## New Features
@@ -50,3 +54,7 @@ https://retroachievements.org/game/28137
 1. No sound effect when reequipping the fists of argus
 1. Starting in Tartarus requires you to enter and exit the nearby NPC door to allow the outer area to scroll
 1. The Salamander Shield has been replaced with a Golden Athena's Shield in terms of drops.  This is an intentional tradeoff to allow for the Golden Apple drop to be displayed given the limitations of the vanilla game.
+
+## Base hack
+### Explorer Edition
+https://www.romhacking.net/hacks/7581/
