@@ -9,10 +9,11 @@ Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 ## Available Builds
 
 ### 1.77 Development - Recommended
-Available via Discord linked above.  Other authorized hosts: none
+Available via Discord linked above.  Other authorized hosts: none.
 
 ### 1.41 Release
-Use only with the US version of the game.  Other authorized hosts: RHDO
+Use only with the US version of the game.  Other authorized hosts: RHDO.
+
 https://www.romhacking.net/hacks/8283/
 
 ## Legend
