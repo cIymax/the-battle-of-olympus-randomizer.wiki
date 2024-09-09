@@ -2,7 +2,7 @@
 
 ## Discord
 
-Non-expiring invite to Discord community: https://discord.gg/n6qaSM7Bwt
+Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
 ## Download
 
