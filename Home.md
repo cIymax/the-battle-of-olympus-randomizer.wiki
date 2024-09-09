@@ -32,7 +32,7 @@ https://www.romhacking.net/hacks/8283/
 1. Olive-carrying capacity expanded from 99 to 990.
 
 ## Balancing Changes
-1. Olive pickup rate increased to 16x (10x with increased carrying capacity; see below)*
+1. Olive pickup rate increased to 16x (10x with increased carrying capacity—see above)*
 1. Salamander-skin pickup rate increased to 4x*
 1. Tartarus available from game start.*  Great for low% challenge runs!
 1. Quick start starts you at Zeus's Temple by default, with three starting items including Ocarina
