@@ -39,7 +39,7 @@ https://www.romhacking.net/hacks/8283/
 1. Tartarus troll door nerfed
 1. Supports Retro Achievements—see below
 
-## Game Balancing
+## Game Rebalancing
 1. Olive pickup rate increased to 16x (10x with increased carrying capacity—see above)*
 1. Salamander-skin pickup rate increased to 4x*
 1. Tartarus available from game start.*  Great for low% challenge runs!
