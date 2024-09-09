@@ -17,7 +17,7 @@ https://www.romhacking.net/hacks/8283/
 
 ## Legend
 \* Included in base hack, Explorer Edition
-+ Available only in Development build
+\+ Available only in Development build
 
 ## Randomizer
 1. All items randomized.  Includes NPC items, enemy items, and background items
