@@ -1,4 +1,6 @@
 # Battle of Olympus: Item Randomizer
+![](https://www.romhacking.net/hacks/nes/images/titles/8283titlescreen.png)
+![](https://www.romhacking.net/hacks/nes/images/8283screenshot4.png)
 
 ## Community Discord
 
