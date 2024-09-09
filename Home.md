@@ -37,6 +37,14 @@ Non-expiring invite to Discord community: https://discord.gg/n6qaSM7Bwt
 1. Choose between ocarina and harp for three-item starts
 1. Tartarus troll door nerfed
 
+## Retro Achievements
+
+### Core Set
+https://retroachievements.org/game/27741
+
+### Bonus Set
+https://retroachievements.org/game/28137
+
 ## Known issues
 1. Enemy items and background items may not show the correct sprite.  This is due to limitations in the way the vanilla game stores game data in the different rom banks.
 1. No sound effect when reequipping the fists of argus
