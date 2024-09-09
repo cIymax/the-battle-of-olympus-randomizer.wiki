@@ -36,7 +36,7 @@ https://www.romhacking.net/hacks/8283/
 
 ## Balancing Changes
 1. Quick start starts you at Zeus's Temple by default, with three starting items including Ocarina
-1. Softlock potential have been eliminated by making certain bosses vulnerable to wooden weapons, though they will still require a greater number of hits
+1. Softlock potential has been eliminated by making certain bosses vulnerable to wooden weapons, though they will still require a greater number of hits
 1. Sword Argus no longer depletes player health
 1. Overfarming protection removed, so drop rates will not be reduced no matter how much you farm in the same area
 
