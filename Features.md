@@ -1,3 +1,6 @@
+![](https://www.romhacking.net/hacks/nes/images/titles/8283titlescreen.png)
+![](https://www.romhacking.net/hacks/nes/images/8283screenshot4.png)
+
 ## 1. Legend
 \* Included in base hack, Explorer Edition
 
