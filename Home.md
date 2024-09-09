@@ -12,7 +12,7 @@ Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 Use only with the US version of the game.  Other authorized hosts: RHDO
 https://www.romhacking.net/hacks/8283/
 
-### 1.77 Dev Build
+### 1.77 Development
 Available via Discord linked above.  Other authorized hosts: none
 
 ## Legend
