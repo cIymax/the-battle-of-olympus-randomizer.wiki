@@ -13,6 +13,13 @@ https://www.romhacking.net/hacks/8283/
 ## Legend
 \* Included in base hack, Explorer Edition
 
+## Randomizer
+1. All items randomized, including NPC items, enemy items, and background items
+1. Manual and auto seeding
+1. Configure or even randomize your starting location
+1. Configure the number of starting items in a range from zero to four
+1. Choose between ocarina and harp for three-item starts
+
 ## New Features
 1. Seaway unblocked between Argolis and Phrygia.*  Creates new routing possibilities!
 1. New weapon: fists of Argus.  May have been a dev weapon!
@@ -30,6 +37,7 @@ https://www.romhacking.net/hacks/8283/
 1. Nerfed Tartarus City's upside-down gap jump's forced flip point
 1. Player kill switch: hold Select while exiting the inventory menu.  Great for speedrun attempts!
 1. Olive-carrying capacity expanded from 99 to 990.
+1. Tartarus troll door nerfed
 
 ## Balancing Changes
 1. Olive pickup rate increased to 16x (10x with increased carrying capacity—see above)*
@@ -39,14 +47,6 @@ https://www.romhacking.net/hacks/8283/
 1. Softlock potential has been eliminated by making certain bosses vulnerable to wooden weapons, though they will still require a greater number of hits
 1. Sword Argus no longer depletes player health
 1. Overfarming protection removed, so drop rates will not be reduced no matter how much you farm in the same area
-
-## Randomizer
-1. All items randomized, including NPC items, enemy items, and background items
-1. Manual and auto seeding
-1. Configure or even randomize your starting location
-1. Configure the number of starting items in a range from zero to four
-1. Choose between ocarina and harp for three-item starts
-1. Tartarus troll door nerfed
 
 ## Retro Achievements
 
