@@ -8,7 +8,9 @@ Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
 ## 2. Patch Info
 
-Use only with the US version of the game with CRC32 of 6B53006A.
+1. Use only with the US version of the game with CRC32 of 6B53006A.
+1. Recommended patcher: [Flips](https://www.romhacking.net/utilities/1040/) (Windows/Linux), [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher) (Android), [MultiPatch](https://www.romhacking.net/utilities/746) (MacOS)
+1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2) (Windows/Linux/MacOS), [RetroArch with Mesen core](https://play.google.com/store/apps/details?id=com.retroarch) (Android)
 
 ## 3. Available Builds
 
