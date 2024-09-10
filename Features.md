@@ -1,19 +1,19 @@
 ![](https://www.romhacking.net/hacks/nes/images/titles/8283titlescreen.png)
 ![](https://www.romhacking.net/hacks/nes/images/8283screenshot4.png)
 
-## 1. Legend
+## A. Legend
 \* Included in base hack, Explorer Edition
 
 \+ Available only in Development build
 
-## 2. Randomizer
+## B. Randomizer
 1. All items randomized.  Includes NPC items, enemy items, and background items
 1. Manual and auto seeding
 1. Configure or even randomize your starting location for manual seeding (and auto seeding+)
 1. Configure the number of starting items in a range from zero to four
 1. Choose between ocarina and harp for three-item starts
 
-## 3. New Secrets
+## C. New Secrets
 1. New weapon: fists of Argus.  May have been a dev weapon!
 1. The lighting effect of the fist Argus has been moved to a new fire projectile for the fists, which allows the poor range of fist Argus to be improved.+  Hold A while executing the Argus to activate the fire projectile.
 1. New harp warp in Argolis when you have 66 or 660 olives
@@ -23,7 +23,7 @@
 1. Super option that increases player running jump height by 50% of base jump height without sandals.+  Does not affect standing jump height or walking jump height.
 1. Player kill switch: hold Select while exiting the inventory menu.+  Great for speedrun attempts!
 
-## 4. Game Improvements
+## D. Game Improvements
 1. Seaway unblocked between Argolis and Phrygia.*  Creates new routing possibilities!
 1. Harp routes rerouted to form a greater, singular loop.  It's between Phthia, Laconia, and Argolis.
 1. Argus beam range extended by the number of fragments of love you have collected, for a max added range of 200%.+
@@ -35,7 +35,7 @@
 1. Tartarus troll door nerfed+
 1. Supports Retro Achievements ([info](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#4-retro-achievements)).
 
-## 5. Game Rebalancing
+## E. Game Rebalancing
 1. Olive pickup rate increased to 16x (10x with increased carrying capacity—see above)*
 1. Salamander-skin pickup rate increased to 4x*
 1. Tartarus available from game start.*  Great for low% challenge runs!
@@ -44,7 +44,7 @@
 1. Sword Argus no longer depletes player health+
 1. Overfarming protection removed, so drop rates will not be reduced no matter how much you farm in the same area+
 
-## 6. Known Issues
+## F. Known Issues
 1. Enemy items and background items may not show the correct sprite.  This is due to limitations in the way the vanilla game stores game data in the different rom banks.
 1. No sound effect when reequipping the fists of argus
 1. Starting in Tartarus requires you to enter and exit the nearby NPC door to allow the outer area to scroll
