@@ -6,15 +6,20 @@
 
 Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
+## 2. Path Info
+
+Use only with the US version of the game.
+
 ## 2. Available Builds
+
+### v1.41 Release
+
+Other authorized hosts: RHDO.
+
+https://www.romhacking.net/hacks/8283/
 
 ### v1.77 Development
 Recommended.  Private build available via Discord linked above.  Other authorized hosts: none.
-
-### v1.41 Release
-Use only with the US version of the game.  Other authorized hosts: RHDO.
-
-https://www.romhacking.net/hacks/8283/
 
 ## 3. Features
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/Features
