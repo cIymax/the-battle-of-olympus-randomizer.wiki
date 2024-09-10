@@ -6,11 +6,11 @@
 
 Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
-## 2. Path Info
+## 2. Patch Info
 
 Use only with the US version of the game.
 
-## 2. Available Builds
+## 3. Available Builds
 
 ### v1.41 Release
 
@@ -21,10 +21,10 @@ https://www.romhacking.net/hacks/8283/
 ### v1.77 Development
 Recommended.  Private build available via Discord linked above.  Other authorized hosts: none.
 
-## 3. Features
+## 4. Features
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/Features
 
-## 4. Retro Achievements
+## 5. Retro Achievements
 
 ### Core Set
 https://retroachievements.org/game/27741
@@ -32,6 +32,6 @@ https://retroachievements.org/game/27741
 ### Bonus Set
 https://retroachievements.org/game/28137
 
-## 5. Base Hack
+## 6. Base Hack
 ### Explorer Edition
 https://www.romhacking.net/hacks/7581/
