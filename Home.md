@@ -8,7 +8,7 @@ Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
 ## 2. Patch Info
 
-Use only with the US version of the game.
+Use only with the US version of the game with CRC32 of 6B53006A.
 
 ## 3. Available Builds
 
