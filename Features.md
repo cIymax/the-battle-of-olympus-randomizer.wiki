@@ -45,6 +45,7 @@
 1. Overfarming protection removed, so drop rates will not be reduced no matter how much you farm in the same area+
 
 ## F. Known Issues
+1. Password system has been repurposed for manual seed entry.  So the password system is no longer present.  The password system would have needed to be overhauled anyway to accommodate hack state.
 1. Enemy items and background items may not show the correct sprite.  This is due to limitations in the way the vanilla game stores game data in the different rom banks.
 1. No sound effect when reequipping the fists of Argus
 1. Starting in Tartarus requires you to enter and exit the nearby NPC door to allow the outer area to scroll
