@@ -6,14 +6,18 @@
 
 Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
-## B. Patch Info
+## B. Trailer
+
+https://www.youtube.com/watch?v=n4Fh21_hAgU
+
+## C. Patch Info
 
 1. Use only with the US version of the game with CRC32 of 6B53006A.
 1. Recommended patcher: [Flips](https://www.romhacking.net/utilities/1040/) (Windows/Linux), [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher) (Android), [MultiPatch](https://www.romhacking.net/utilities/746) (MacOS)
 1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2) (Windows/Linux/MacOS), [RetroArch](https://play.google.com/store/apps/details?id=com.retroarch) with Mesen core (Android)
 1. If going for achievements, use RetroArch with Mesen core or get suggestions from our Discord members.  Core Set and Bonus Set require different patches.
 
-## C. Available Builds
+## D. Available Builds
 
 ### v1.41 Release
 
@@ -24,10 +28,10 @@ https://www.romhacking.net/hacks/8283/
 ### v1.77 Development
 Recommended.  Private build available via Discord linked above.  Other authorized hosts: none.
 
-## D. Features
+## E. Features
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/Features
 
-## E. Retro Achievements
+## F. Retro Achievements
 
 ### Core Set
 https://retroachievements.org/game/27741
@@ -35,6 +39,6 @@ https://retroachievements.org/game/27741
 ### Bonus Set
 https://retroachievements.org/game/28137
 
-## F. Base Hack
+## G. Base Hack
 ### Explorer Edition
 https://www.romhacking.net/hacks/7581/
