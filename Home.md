@@ -6,7 +6,7 @@
 
 Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
-## B. Trailer
+## B. Hack Trailer
 
 https://www.youtube.com/watch?v=n4Fh21_hAgU
 
@@ -38,6 +38,9 @@ https://retroachievements.org/game/27741
 
 ### Bonus Set
 https://retroachievements.org/game/28137
+
+### Achievement Trailer
+https://www.youtube.com/watch?v=1rjQdB3yiXU
 
 ## G. Base Hack
 ### Explorer Edition
