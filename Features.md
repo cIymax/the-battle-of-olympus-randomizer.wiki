@@ -43,6 +43,7 @@
 1. Softlock potential has been eliminated by making certain bosses vulnerable to wooden weapons, though they will still require a greater number of hits
 1. Sword Argus no longer depletes player health+
 1. Overfarming protection removed, so drop rates will not be reduced no matter how much you farm in the same area+
+1. Removes blocking of enemy respawns, so olive and bay-leaf drops automatically disappear after two seconds have passed+
 
 ## F. Known Issues
 1. Password system has been repurposed for manual seed entry.  So the password system is no longer present.  The password system would have needed to be overhauled anyway to accommodate hack state.
