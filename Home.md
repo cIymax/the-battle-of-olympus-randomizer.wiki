@@ -26,7 +26,7 @@ Other authorized hosts: RHDO.
 https://www.romhacking.net/hacks/8283/
 
 ### v1.78 Development
-Recommended.  Private build available via Discord linked above.  Other authorized hosts: none.
+Recommended.  Private build.  Available via Discord linked above.  Other authorized hosts: none.
 
 ## E. Features
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/Features
