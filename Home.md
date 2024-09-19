@@ -45,3 +45,7 @@ https://www.youtube.com/watch?v=1rjQdB3yiXU
 ## G. Base Hack
 ### Explorer Edition
 https://www.romhacking.net/hacks/7581/
+
+## H. Related Hacks
+### Infinite Olives
+https://romhackplaza.org/romhacks/battle-of-olympus-infinite-olives-nes/
