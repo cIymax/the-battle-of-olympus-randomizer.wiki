@@ -33,14 +33,29 @@ https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/Features
 
 ## F. Retro Achievements
 
-### Core Set
+### Item Randomizer
+
+#### Core Set
 https://retroachievements.org/game/27741
 
-### Bonus Set
+#### Bonus Set
 https://retroachievements.org/game/28137
 
-### Achievement Trailer
+#### Achievement Trailer
 https://www.youtube.com/watch?v=1rjQdB3yiXU
+
+### Vanilla
+
+From the Same Author
+
+#### Core Set
+https://retroachievements.org/game/1571
+
+#### Bonus Set
+https://retroachievements.org/game/22872
+
+#### Achievement Trailer
+https://www.youtube.com/watch?v=sTLFMkNZPIc
 
 ## G. Base Hack
 ### Explorer Edition
