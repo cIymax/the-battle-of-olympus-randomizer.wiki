@@ -25,7 +25,7 @@ Other authorized hosts: RHDO.
 
 https://www.romhacking.net/hacks/8283/
 
-### v1.78 Development
+### v1.81 Development
 Recommended.  Private build.  Available via Discord linked above.  Other authorized hosts: none.
 
 ## E. Features
