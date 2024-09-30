@@ -33,6 +33,9 @@
 1. Nerfed Tartarus City's upside-down gap jump's forced flip point+
 1. Olive-carrying capacity expanded from 99 to 990.+
 1. Tartarus troll door nerfed+
+1. Drops disappear after two seconds+
+1. Enemies respawn automatically+
+1. Option for vanilla item locations+
 1. Supports Retro Achievements ([info](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#f-retro-achievements)).
 
 ## E. Game Rebalancing
