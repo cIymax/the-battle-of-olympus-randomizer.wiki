@@ -37,6 +37,7 @@
 1. Enemies respawn automatically+
 1. Option for vanilla item locations+
 1. Cerberus stays dead+
+1. Hold B to Run+ (replaces Turbo option)
 1. Supports Retro Achievements ([info](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#f-retro-achievements)).
 
 ## E. Game Rebalancing
