@@ -30,10 +30,10 @@ Recommended.  Private build.  Available via Discord linked above.  Other authori
 
 ### Versioning Scheme
 
-v0.1 - item shuffling: proof of concept
-v0.6 - auto seeding
-v0.9 - manual seeding - released as v1.0
-+0.01 increments for post-release patches
+* v0.1 - item shuffling: proof of concept
+* v0.6 - auto seeding
+* v0.9 - manual seeding - released as v1.0
+* +0.01 increments for post-release patches
 
 ## E. Features
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/Features
