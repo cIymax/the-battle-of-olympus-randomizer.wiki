@@ -41,7 +41,7 @@
 1. Supports Retro Achievements ([info](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#f-retro-achievements)).
 
 ## E. Game Rebalancing
-1. Olive pickup rate increased to 16x (10x with increased carrying capacity—see above)*
+1. Olive pickup rate increased to 16x* (10x with increased carrying capacity+—see above)
 1. Salamander-skin pickup rate increased to 4x*
 1. Tartarus available from game start.*  Great for low% challenge runs!
 1. Quick start starts you at Zeus's Temple by default, with three starting items including Ocarina
@@ -49,6 +49,7 @@
 1. Sword Argus no longer depletes player health+
 1. Overfarming protection removed, so drop rates will not be reduced no matter how much you farm in the same area+
 1. Removes blocking of enemy respawns, so olive and bay-leaf drops automatically disappear after two seconds have passed+
+1. Salamander-skin drop rate increased to 4x while pickup rate reduced to 1x+
 
 ## F. Known Issues
 1. Password system has been repurposed for manual seed entry.  So the password system is no longer present.  The password system would have needed to be overhauled anyway to accommodate hack state.
