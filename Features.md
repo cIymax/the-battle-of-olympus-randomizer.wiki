@@ -41,7 +41,6 @@ Everything done inside the rom.  No web app or program needed to randomize.
 1. Option for vanilla item locations+
 1. Cerberus stays dead+
 1. Hold B to Run+ (replaces Turbo option)
-1. Player projectile speed doubled+
 1. Supports Retro Achievements ([info](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#f-retro-achievements)).
 
 ## E. Game Rebalancing
@@ -54,6 +53,7 @@ Everything done inside the rom.  No web app or program needed to randomize.
 1. Overfarming protection removed, so drop rates will not be reduced no matter how much you farm in the same area+
 1. Removes blocking of enemy respawns, by making olive and bay-leaf drops automatically disappear after two seconds have passed+
 1. Salamander-skin drop rate increased to 4x while pickup rate reduced to 1x+
+1. Player projectile speed doubled+
 
 ## F. Known Issues
 1. Password system has been repurposed for manual seed entry.  So the password system is no longer present.  The password system would have needed to be overhauled anyway to accommodate hack state.
