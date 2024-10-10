@@ -7,7 +7,9 @@
 \+ Available only in Development build
 
 ## B. Randomizer
-1. Everything done inside the rom.  No web app or program needed to randomize.
+
+Everything done inside the rom.  No web app or program needed to randomize.
+
 1. All items randomized.  Includes NPC items, enemy items, and background items
 1. Manual and auto seeding
 1. Configure or even randomize your starting location for manual seeding (and auto seeding+)
