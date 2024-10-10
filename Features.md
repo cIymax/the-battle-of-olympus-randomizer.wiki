@@ -52,7 +52,7 @@ Everything done inside the rom.  No web app or program needed to randomize.
 1. Softlock potential has been eliminated by making certain bosses vulnerable to wooden weapons, though they will still require a greater number of hits
 1. Sword Argus no longer depletes player health+
 1. Overfarming protection removed, so drop rates will not be reduced no matter how much you farm in the same area+
-1. Removes blocking of enemy respawns, so olive and bay-leaf drops automatically disappear after two seconds have passed+
+1. Removes blocking of enemy respawns, by making olive and bay-leaf drops automatically disappear after two seconds have passed+
 1. Salamander-skin drop rate increased to 4x while pickup rate reduced to 1x+
 
 ## F. Known Issues
