@@ -41,6 +41,7 @@ Everything done inside the rom.  No web app or program needed to randomize.
 1. Option for vanilla item locations+
 1. Cerberus stays dead+
 1. Hold B to Run+ (replaces Turbo option)
+1. Player projectile speed doubled+
 1. Supports Retro Achievements ([info](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#f-retro-achievements)).
 
 ## E. Game Rebalancing
