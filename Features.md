@@ -8,7 +8,7 @@
 
 ## B. Randomizer
 
-Everything done inside the rom.  No web app or program needed to randomize.  No need to repatch for a new randomization each time.
+All of the randomizing is done inside the rom.  No web app or program needed to randomize.  No need to repatch for a new randomization each time.
 
 1. All items randomized.  Includes NPC items, enemy items, and background items
 1. Manual and auto seeding
