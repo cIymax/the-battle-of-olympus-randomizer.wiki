@@ -4,6 +4,7 @@
 
 ## A. Community Discord
 Battle of Olympus Central - brought to you by the Item Rando Community
+
 Non-expiring invite: https://discord.gg/n6qaSM7Bwt
 
 ## B. Hack Trailer
