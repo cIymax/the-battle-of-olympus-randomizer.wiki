@@ -3,7 +3,7 @@
 ![](https://www.romhacking.net/hacks/nes/images/8283screenshot4.png)
 
 ## A. Community Discord
-Battle of Olympus Central - brought to you by the Item Rando Community
+Battle of Olympus Central - brought to you by the Item Rando community
 
 Non-expiring [invite](https://discord.gg/n6qaSM7Bwt)
 
