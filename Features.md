@@ -65,3 +65,4 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. The Salamander Shield has been replaced with a Golden Athena's Shield in terms of drops.+  This is an intentional tradeoff to allow for the Golden Apple drop to be displayed given the limitations of the vanilla game.
 1. The Release build has a bug that shows you a Prometheus clone if you take a death in Argolis after a Harp warp.  This has been fixed in the Development build.+
 1. Staff fireballs have double the range due to the speed increase.+
+1. Enable screen scrolling when starting in Tartarus Caves.+
