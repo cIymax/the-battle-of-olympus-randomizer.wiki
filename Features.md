@@ -15,6 +15,8 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. Configure or even randomize your starting location for manual seeding (and auto seeding+)
 1. Configure the number of starting items in a range from zero to four
 1. Choose between ocarina and harp for three-item starts
+1. Option for vanilla item locations+
+1. Option for NPC rando with support for seeding
 
 ## C. New Secrets
 1. New weapon: fists of Argus.  May have been a dev weapon!
@@ -38,7 +40,6 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. Tartarus troll door nerfed+
 1. Drops disappear after two seconds+
 1. Enemies respawn automatically+
-1. Option for vanilla item locations+
 1. Cerberus stays dead+
 1. Hold B to Run+ (replaces Turbo option)
 1. Enter the hidden door in Argolis without needing the Eye of Graeae+
