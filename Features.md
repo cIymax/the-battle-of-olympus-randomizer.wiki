@@ -26,7 +26,7 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. New harp warp in Argolis when you have 66 (or 660+) olives
 1. "Konami codes" for starting near or at the end of game progression.  Great for attempting boss challenges!
 1. Fist and sandal-less overrides for Konami codes+
-1. Turbo option that increases player movement speed by 50%.+
+1. Turbo option that increases player movement speed by 50%.+@ (redisabled for holding B to run)
 1. Super option that increases player running jump height by 50% of base jump height without sandals.+  Does not affect standing jump height or walking jump height.
 1. Player kill switch: hold Select while exiting the inventory menu.+  Great for speedrun attempts!
 
