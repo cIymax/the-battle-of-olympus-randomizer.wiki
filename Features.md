@@ -39,10 +39,10 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. The cutscene preceding the title screen has been skipped+
 1. Nerfed Tartarus City's upside-down gap jump's forced flip point+
 1. Olive-carrying capacity expanded from 99 to 990.+
-1. Tartarus troll door nerfed+@
+1. Tartarus troll door nerfed+@ (redisabled for NPC rando)
 1. Drops disappear after two seconds+
 1. Enemies respawn automatically+
-1. Cerberus stays dead+@
+1. Cerberus stays dead+@ (redisabled for NPC rando)
 1. Hold B to Run+ (replaces Turbo option)
 1. Enter the hidden door in Argolis without needing the Eye of Graeae+
 1. Get your stolen item back from Ares+
