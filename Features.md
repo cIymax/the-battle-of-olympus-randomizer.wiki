@@ -16,7 +16,7 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. Configure the number of starting items in a range from zero to four
 1. Choose between ocarina and harp for three-item starts
 1. Option for vanilla item locations+
-1. Option for NPC rando with support for seeding
+1. Option for NPC rando with support for seeding+
 
 ## C. New Secrets
 1. New weapon: fists of Argus.  May have been a dev weapon!
