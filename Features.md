@@ -63,7 +63,7 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. Player projectile speed doubled+
 
 ## F. Technical
-1. Rom size doubled
+1. Rom size doubled from 128 KB to 256 KB
 
 ## G. Known Issues
 1. Password system has been repurposed for manual seed entry.  So the password system is no longer present.  The password system would have needed to be overhauled anyway to accommodate hack state.
