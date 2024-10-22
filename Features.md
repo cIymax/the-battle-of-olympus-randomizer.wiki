@@ -62,7 +62,10 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. Salamander-skin drop rate increased to 4x while pickup rate reduced to 1x+
 1. Player projectile speed doubled+
 
-## F. Known Issues
+## F. Technical
+1. Rom size doubled
+
+## G. Known Issues
 1. Password system has been repurposed for manual seed entry.  So the password system is no longer present.  The password system would have needed to be overhauled anyway to accommodate hack state.
 1. Enemy items and background items may not show the correct sprite.  This is due to limitations in the way the vanilla game stores game data in the different rom banks.
 1. No sound effect or graphical effect in inventory screen when reequipping the fists of Argus
