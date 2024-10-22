@@ -69,7 +69,6 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. Password system has been repurposed for manual seed entry.  So the password system is no longer present.  The password system would have needed to be overhauled anyway to accommodate hack state.
 1. Enemy items and background items may not show the correct sprite.  This is due to limitations in the way the vanilla game stores game data in the different rom banks.
 1. No sound effect or graphical effect in inventory screen when reequipping the fists of Argus
-1. Starting in Tartarus requires you to enter and exit the nearby NPC door to allow the outer area to scroll
 1. The Salamander Shield has been replaced with a Golden Athena's Shield in terms of drops.+  This is an intentional tradeoff to allow for the Golden Apple drop to be displayed given the limitations of the vanilla game.
 1. The Release build has a bug that shows you a Prometheus clone if you take a death in Argolis after a Harp warp.  This has been fixed in the Development build.+
 1. Staff fireballs have double the range due to the speed increase.+
