@@ -53,7 +53,8 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. Salamander-skin pickup rate* (or drop rate+) increased to 4x
 1. Tartarus available from game start.*  Great for low% challenge runs!
 1. Quick start starts you at Zeus's Temple by default, with three starting items including Ocarina
-1. Softlock potential has been eliminated by making certain bosses vulnerable to wooden weapons, though they will still require a greater number of hits
+1. Softlock potential has been eliminated by making certain bosses vulnerable to wooden weapons
+1. Weapon damage range expanded so wooden weapons can do weaker damage to bosses than staff
 1. Sword Argus no longer depletes player health+
 1. Overfarming protection removed, so drop rates will not be reduced no matter how much you farm in the same area+
 1. Removes blocking of enemy respawns, by making olive and bay-leaf drops automatically disappear after two seconds have passed+
