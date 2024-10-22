@@ -44,7 +44,7 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 1. Enemies respawn automatically+
 1. Cerberus stays dead+@ (redisabled for NPC rando)
 1. Hold B to Run+ (replaces Turbo option)
-1. Enter the hidden door in Argolis without needing the Eye of Graeae+
+1. Enter the hidden door in Argolis without needing the Eye of Graeae to reach the hidden shore+
 1. Get your stolen item back from Ares+
 1. Supports Retro Achievements ([info](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#f-retro-achievements)).
 
