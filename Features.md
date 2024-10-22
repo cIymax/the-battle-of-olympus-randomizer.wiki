@@ -14,9 +14,9 @@ Everything is done inside the rom.  No web app or program needed to randomize.  
 
 1. All items randomized.  Includes NPC items, enemy items, and background items
 1. Manual and auto seeding
-1. Configure or even randomize your starting location for manual seeding (and auto seeding+)
-1. Configure the number of starting items in a range from zero to four
-1. Choose between ocarina and harp for three-item starts
+1. Can configure or even randomize your starting location for manual seeding (and auto seeding+)
+1. Can configure the number of starting items in a range from zero to four
+1. Can choose between ocarina and harp for three-item starts
 1. Option for vanilla item locations+
 1. Option for NPC rando with support for seeding+
 
