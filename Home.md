@@ -65,7 +65,7 @@ https://www.youtube.com/watch?v=sTLFMkNZPIc
 
 ## G. Base Hack
 ### Explorer Edition
-https://www.romhacking.net/hacks/7581/
+https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/2.-Explorer-Edition-base-hack
 
 ## H. Related Hacks
 ### Infinite Olives
