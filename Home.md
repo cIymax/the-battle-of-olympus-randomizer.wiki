@@ -69,4 +69,4 @@ https://www.romhacking.net/hacks/7581/
 
 ## H. Related Hacks
 ### Infinite Olives
-https://romhackplaza.org/romhacks/battle-of-olympus-infinite-olives-nes/
+https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/3.-Infinite-Olives-sister-hack
