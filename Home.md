@@ -2,6 +2,9 @@
 ![](https://www.romhacking.net/hacks/nes/images/titles/8283titlescreen.png)
 ![](https://www.romhacking.net/hacks/nes/images/8283screenshot4.png)
 
+- Randomize items for new and exciting gameplay possibilities.
+- Synergizes with the Explorer Edition hack, which is included in the same patch.
+
 ## A. Community Discord
 Battle of Olympus Central - brought to you by the Item Rando community [non-expiring [invite](https://discord.gg/n6qaSM7Bwt)]
 
