@@ -35,7 +35,7 @@ Recommended.  Private build.  Available via BoO Central [Discord](https://github
 * +0.01 increments for post-release patches
 
 ## E. Features
-https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/Features
+https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/1.-Features
 
 ## F. Retro Achievements
 
