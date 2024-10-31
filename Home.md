@@ -44,7 +44,11 @@ Recommended.  Private build.  Available via BoO Central [Discord](https://github
 ## F. Features
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/1.-Features
 
-## G. Retro Achievements
+## G. Speedruns.com Leaderboard
+
+https://www.speedrun.com/The_Battle_of_Olympus_Item_Randomizer
+
+## H. Retro Achievements
 
 ### Item Randomizer
 
@@ -70,10 +74,10 @@ https://retroachievements.org/game/22872
 #### Achievement Trailer
 https://www.youtube.com/watch?v=sTLFMkNZPIc
 
-## H. Base Hack
+## I. Base Hack
 ### Explorer Edition
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/2.-Explorer-Edition-base-hack
 
-## I. Related Hacks
+## J. Related Hacks
 ### Infinite Olives
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/3.-Infinite-Olives-sister-hack
