@@ -44,7 +44,7 @@ Recommended.  Private build.  Available via BoO Central [Discord](https://github
 ## F. Features
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/1.-Features
 
-## G. Speedruns.com Leaderboard
+## G. Speedrun.com Leaderboard
 
 https://www.speedrun.com/The_Battle_of_Olympus_Item_Randomizer
 
