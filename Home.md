@@ -31,7 +31,7 @@ Other authorized hosts: RHDO.
 
 https://www.romhacking.net/hacks/8283/
 
-### v1.93 Development
+### v1.94 Development
 Recommended.  Private build.  Available via BoO Central [Discord](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#a-community-discord).  Other authorized hosts: none.
 
 ### Versioning Scheme
