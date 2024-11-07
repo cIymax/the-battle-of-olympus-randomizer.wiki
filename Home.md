@@ -7,7 +7,7 @@
 
 ## A. Distinctions
 
-Derivative hack of a base hack that received _Essential NES Romhacks of All Time_ honors (2024)
+Derived from a base hack that received _Essential NES Romhacks of All Time_ honors (2024)
 
 http://www.romhacking.net/news/3078/
 
