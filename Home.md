@@ -5,7 +5,13 @@
 - Randomize items for new and exciting gameplay possibilities.
 - Synergizes with the Explorer Edition [hack](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/2.-Explorer-Edition-base-hack), which is included in the same patch.
 
-## A. Community Discord
+## A. Distinctions
+
+Derivative hack of a base hack that received _Essential NES Romhacks of All Time_ honors (2024)
+
+http://www.romhacking.net/news/3078/
+
+## B. Community Discord
 Battle of Olympus Central - brought to you by the Item Rando community [non-expiring [invite](https://discord.gg/n6qaSM7Bwt)]
 
 ## B. Hack Trailer
