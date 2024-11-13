@@ -2,6 +2,8 @@
 ![](https://www.romhacking.net/hacks/nes/images/titles/8283titlescreen.png)
 ![](https://www.romhacking.net/hacks/nes/images/8283screenshot4.png)
 
+Open-World Self-Randomizing Romhack
+
 - Randomize items for new and exciting gameplay possibilities.
 - Synergizes with the Explorer Edition [hack](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/2.-Explorer-Edition-base-hack), which is included in the same patch.
 
