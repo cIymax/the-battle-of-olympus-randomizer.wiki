@@ -1,5 +1,5 @@
 # Battle of Olympus: Item Randomizer
-Open-World Self-Randomizing Romhack
+Open-World Self-Randomizing Romhack Doubling as Definitive Edition with Vanilla Mode
 
 ![](https://www.romhacking.net/hacks/nes/images/titles/8283titlescreen.png)
 ![](https://www.romhacking.net/hacks/nes/images/8283screenshot4.png)
