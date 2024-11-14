@@ -42,7 +42,7 @@ https://www.romhacking.net/hacks/8283/
 Other authorized hosts: [RHDI](https://romhack.ing/database/content/entry/G41mBZMBIJ1dLCzKOY4r), [RHDO](https://romhackplaza.org/romhacks/battle-of-olympus-item-randomizer-nes/)
 
 ### v2.0 Development
-Recommended.  Private build.  Available via BoO Central [Discord](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#a-community-discord).  Other authorized hosts: none.
+Private build.  Available via BoO Central [Discord](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#a-community-discord).  Other authorized hosts: none.
 
 ### Versioning Scheme
 
