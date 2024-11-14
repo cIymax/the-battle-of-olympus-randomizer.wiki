@@ -1,5 +1,6 @@
 # Battle of Olympus: Item Randomizer
-Open-World Self-Randomizing Romhack Doubling as Definitive Edition with Vanilla Mode
+Open-World Self-Randomizing Romhack
+Dev Build Doubles as Definitive Edition with Vanilla and NPC-Rando Modes
 
 ![](https://www.romhacking.net/hacks/nes/images/titles/8283titlescreen.png)
 ![](https://www.romhacking.net/hacks/nes/images/8283screenshot4.png)
@@ -40,7 +41,7 @@ https://www.romhacking.net/hacks/8283/
 Other authorized hosts: [RHDI](https://romhack.ing/database/content/entry/G41mBZMBIJ1dLCzKOY4r), [RHDO](https://romhackplaza.org/romhacks/battle-of-olympus-item-randomizer-nes/)
 
 ### v2.0 Development
-Recommended.  Private dev build.  Available via BoO Central [Discord](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#a-community-discord).  Other authorized hosts: none.
+Recommended.  Private build.  Available via BoO Central [Discord](https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki#a-community-discord).  Other authorized hosts: none.
 
 ### Versioning Scheme
 
