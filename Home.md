@@ -16,7 +16,7 @@ Derived from a base hack that received _Essential NES Romhacks of All Time_ hono
 http://www.romhacking.net/news/3078/
 
 ## B. Community Discord
-Battle of Olympus Central - brought to you by the Item Rando community [non-expiring [invite](https://discord.gg/n6qaSM7Bwt)]
+Battle of Olympus Central [non-expiring [invite](https://discord.gg/n6qaSM7Bwt)]
 
 ## C. Hack Trailer
 
