@@ -26,14 +26,18 @@ https://www.youtube.com/watch?v=n4Fh21_hAgU
 
 https://www.romhacking.net/news/2995/
 
-## E. Patch Info
+## E. Site Publication
+
+https://ff5central.com/romhacks/battle-of-olympus-item-randomizer-released/
+
+## F. Patch Info
 
 1. Use only with the US version of the game with CRC32 of 6B53006A.
 1. Recommended patcher: [Flips](https://www.romhacking.net/utilities/1040/) (Windows/Linux), [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher) (Android), [MultiPatch](https://www.romhacking.net/utilities/746) (MacOS)
 1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2) (Windows/Linux/MacOS), [RetroArch](https://play.google.com/store/apps/details?id=com.retroarch) with Mesen core (Android)
 1. If going for achievements, use RetroArch with Mesen core or get suggestions from our Discord members.  Core Set and Bonus Set require different patches.
 
-## F. Available Builds
+## G. Available Builds
 
 ### v1.41 Release
 
@@ -51,14 +55,14 @@ Private build.  Available via BoO Central [Discord](https://github.com/cIymax/th
 * v0.9 - manual seeding - released as v1.0
 * +0.01 increments for post-release patches
 
-## G. Features
+## H. Features
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/1.-Features
 
-## H. Speedrun.com Leaderboard
+## I. Speedrun.com Leaderboard
 
 https://www.speedrun.com/The_Battle_of_Olympus_Item_Randomizer
 
-## I. Retro Achievements
+## J. Retro Achievements
 
 ### Item Randomizer
 
@@ -84,10 +88,10 @@ https://retroachievements.org/game/22872
 #### Achievement Trailer
 https://www.youtube.com/watch?v=sTLFMkNZPIc
 
-## J. Base Hack
+## K. Base Hack
 ### Explorer Edition
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/2.-Explorer-Edition-base-hack
 
-## K. Related Hacks
+## L. Related Hacks
 ### Infinite Olives
 https://github.com/cIymax/the-battle-of-olympus-randomizer/wiki/3.-Infinite-Olives-sister-hack
