@@ -43,7 +43,7 @@ https://ff5central.com/romhacks/battle-of-olympus-item-randomizer-released/
 
 https://www.romhacking.net/hacks/8283/
 
-Other authorized hosts: [RHDI](https://romhack.ing/database/content/entry/G41mBZMBIJ1dLCzKOY4r), [RHDO](https://romhackplaza.org/romhacks/battle-of-olympus-item-randomizer-nes/)
+Other authorized hosts: [RHDO](https://romhackplaza.org/romhacks/battle-of-olympus-item-randomizer-nes/)
 
 ### v2.17 Development
 Private build.  Early access available via [Game Jolt](https://gamejolt.com/games/randoADV/983969).
